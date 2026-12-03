@@ -13,15 +13,16 @@
 
 
 <p align="center">
-  🔍 Interested in <b>Data Analytics, Business Intelligence & Data Operations</b>.
+  I transform raw, messy datasets into actionable business insights through exploratory data analysis, customer segmentation, SQL querying, and interactive BI dashboards.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ashlesha-sirsikar-69a405240">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://linkedin.com">
+    <img src="https://shields.io" alt="LinkedIn"/>
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:sirsikarashlesha29@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://shields.io" alt="Email"/>
   </a>
 </p>
 
