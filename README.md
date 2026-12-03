@@ -17,15 +17,13 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/ashlesha-sirsikar-69a405240">
+    <img width="48" height="48" src="https://img.icons8.com/color/48/linkedin.png" alt="linkedin"/>
   </a>
-  &nbsp;&nbsp;
   <a href="mailto:sirsikarashlesha29@gmail.com">
-    <img src="https://shields.io" alt="Email"/>
+    <img width="48" height="48" src="https://img.icons8.com/fluency/48/gmail.png" alt="gmail"/>
   </a>
 </p>
-
 
 
 
