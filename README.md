@@ -1,8 +1,8 @@
 
-<h1 align="center">Hi, I'm Ashlesha Sirsikar 👋</h1>
+<h1 align="center">Hi, I'm Ashlesha 👋</h1>
 
 <h3 align="center">
-  Data Analyst | SQL • Python • Power BI • Excel
+  Aspiring Data Analyst | SQL • Python • Power BI • Excel
 </h3>
 
 <p align="center">
@@ -13,11 +13,11 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ashlesha-sirsikar-69a405240">
-    <img width="58" height="48" src="https://img.icons8.com/color/48/linkedin.png" alt="linkedin"/>
+    <img width="50" height="38" src="https://img.icons8.com/color/48/linkedin.png" alt="linkedin"/>
   </a>
    &nbsp;&nbsp;
   <a href="mailto:sirsikarashlesha29@gmail.com">
-    <img width="58" height="48" src="https://img.icons8.com/fluency/48/gmail.png" alt="gmail"/>
+    <img width="50" height="38" src="https://img.icons8.com/fluency/48/gmail.png" alt="gmail"/>
   </a>
 </p>
 
