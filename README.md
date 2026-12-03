@@ -17,18 +17,14 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com">
-    <img src="https://shields.io" height="28" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/ashlesha-sirsikar-69a405240">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  &nbsp;&nbsp;
   <a href="mailto:sirsikarashlesha29@gmail.com">
-    <img src="https://shields.io" height="28" alt="Email"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com">
-    <img src="https://shields.io" height="28" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/EMAIL-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
+
 
 
 
